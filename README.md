@@ -5,6 +5,7 @@
 | 曲绘 | 曲目 | 难度 | Combo | 谱面与音频 |
 |:---:|:---|:---:|---:|:---|
 | [<img src="End-Time/cover.png" width="88" alt="End Time">](End-Time/cover.png) | **[End Time](End-Time/)**<br>Cres | Hard 10 | 958 | [DNT 工程](End-Time/End%20Time.dnt?raw=1) · [JSON 谱面](End-Time/End%20Time.hard.json?raw=1) · [WAV 音频](End-Time/End%20Time.wav?raw=1) |
+| [<img src="诀别书/cover.png" width="88" alt="诀别书">](诀别书/cover.png) | **[诀别书](诀别书/)**<br>邓垚 · 短版 | Hard 7 | 597 | [DNT 工程](诀别书/诀别书.dnt?raw=1) · [JSON 谱面](诀别书/诀别书.hard.json?raw=1) · [WAV 音频](诀别书/诀别书.wav?raw=1) |
 
 ## 使用方法
 
